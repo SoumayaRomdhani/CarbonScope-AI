@@ -1,0 +1,34 @@
+supplier_name,category,country,description_hint
+NorthFuel Energy,stationary_combustion,Italy,diesel for backup generator
+BoilerPro Services,stationary_combustion,Germany,diesel for backup generator
+Atlas Diesel,stationary_combustion,Spain,boiler fuel refill
+Shell Fleet,mobile_combustion,France,logistics van fuel
+DriveGo Mobility,mobile_combustion,Germany,logistics van fuel
+Transit Fuel Card,mobile_combustion,Spain,logistics van fuel
+CoolTech HVAC,refrigerants,Morocco,cooling gas refill
+PolarFix Maintenance,refrigerants,France,HVAC refrigerant maintenance
+ClimaGas,refrigerants,Morocco,HVAC refrigerant maintenance
+Tunis Power Utility,purchased_electricity,Italy,monthly electricity utility bill
+GreenGrid Electric,purchased_electricity,Tunisia,power consumption for head office
+North Africa Power,purchased_electricity,Morocco,monthly electricity utility bill
+FlySmart Travel,business_travel,Italy,flight booking for client meeting
+Business Trips Hub,business_travel,Tunisia,regional business travel
+Nomad Corporate Travel,business_travel,Germany,regional business travel
+Urban Shuttle Co,employee_commuting,France,transport allowance survey estimate
+Mobility Pass,employee_commuting,Morocco,employee commuting reimbursement
+EcoMove Staff Transport,employee_commuting,Morocco,transport allowance survey estimate
+MetalParts Global,purchased_goods,Italy,materials sourcing order
+OfficeCore Supplies,purchased_goods,Italy,industrial components procurement
+ProcureX Materials,purchased_goods,Germany,industrial components procurement
+BlueRoute Logistics,upstream_transport,Germany,upstream logistics service
+PortLink Freight,upstream_transport,Spain,inbound freight shipment
+CargoBridge,upstream_transport,France,inbound freight shipment
+CleanCycle Waste,waste,Italy,landfill disposal invoice
+EcoBin Services,waste,France,landfill disposal invoice
+ReuseWorks,waste,Tunisia,landfill disposal invoice
+Azure Cloud Services,cloud_services,Spain,compute usage and data storage
+AWS Cloud,cloud_services,Italy,monthly SaaS infrastructure bill
+DataStack Hosting,cloud_services,Italy,monthly SaaS infrastructure bill
+PackLoop,packaging,Italy,recycled cardboard packaging order
+GreenWrap Industries,packaging,Germany,plastic wrap procurement
+SmartBox Packaging,packaging,Tunisia,plastic wrap procurement

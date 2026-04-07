@@ -1,0 +1,15 @@
+{
+  "classifier": {
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "avg_confidence": 0.9241
+  },
+  "forecast": {
+    "mae": 3432.992,
+    "rmse": 4804.185
+  },
+  "anomaly": {
+    "anomaly_rate": 0.0602,
+    "rows_scored": 2375
+  }
+}

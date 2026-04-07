@@ -1,0 +1,12 @@
+category,scope,unit,factor_kg_per_unit
+business_travel,Scope 3,km,0.16
+cloud_services,Scope 3,usd,0.08
+employee_commuting,Scope 3,km,0.11
+mobile_combustion,Scope 1,liter,2.31
+packaging,Scope 3,kg,1.9
+purchased_electricity,Scope 2,kwh,0.42
+purchased_goods,Scope 3,usd,0.55
+refrigerants,Scope 1,kg,1430.0
+stationary_combustion,Scope 1,liter,2.68
+upstream_transport,Scope 3,ton_km,0.09
+waste,Scope 3,kg,0.58
